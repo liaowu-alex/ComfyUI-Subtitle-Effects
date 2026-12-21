@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="380" viewBox="0 0 1120 380" role="img" aria-labelledby="title desc">
+<title id="title">Timing two caption cues</title>
+<desc id="desc">An illustrated caption timeline for a three-second clip. The second cue starts at frame 45.</desc>
+<rect x="0" y="0" width="1120" height="380" rx="12" fill="#101518" stroke="none" stroke-width="1" />
+<circle cx="46" cy="39" r="6" fill="#cebaff"/>
+<text x="64" y="45" font-size="17" font-family="Arial, Helvetica, sans-serif" font-weight="700" letter-spacing="1.8" fill="#cebaff" text-anchor="start" >SUBTITLE EFFECTS</text>
+<text x="1078" y="46" font-size="18" font-family="Arial, Helvetica, sans-serif" font-weight="500" letter-spacing="0" fill="#abb8b7" text-anchor="end" >Two cues    /    30 fps</text>
+<path d="M40 72L1080 72" fill="none" stroke="#35413f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="99" width="512" height="138" rx="10" fill="#26243a" stroke="none" stroke-width="1" />
+<rect x="568" y="99" width="512" height="138" rx="10" fill="#c7bbff" stroke="none" stroke-width="1" />
+<text x="296" y="186" font-size="57" font-family="Arial" font-weight="700" letter-spacing="-1.5" fill="#f8f2ff" text-anchor="middle" >Wait for it.</text>
+<g transform="translate(633 190) rotate(0)">
+<text x="0" y="0" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="-2" fill="#251949" text-anchor="start" >Here</text>
+</g>
+<g transform="translate(788 190) rotate(0)">
+<text x="0" y="0" font-size="60" font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="-2" fill="#251949" text-anchor="start" >we</text>
+</g>
+<g transform="translate(894 182) rotate(-8)">
+<text x="0" y="0" font-size="67" font-family="Arial, Helvetica, sans-serif" font-weight="800" letter-spacing="-2" fill="#251949" text-anchor="start" >go!</text>
+</g>
+<path d="M1006 131l7 -14 M1013 143l14 -9 M1015 155l18 2" fill="none" stroke="#473578" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+<rect x="40" y="263" width="516" height="24" rx="5" fill="#655296" stroke="none" stroke-width="1" />
+<rect x="564" y="263" width="516" height="24" rx="5" fill="#cebaff" stroke="none" stroke-width="1" />
+<path d="M40.0 294L40.0 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M74.67 294L74.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M109.33 294L109.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M144.0 294L144.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M178.67 294L178.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M213.33 294L213.33 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M248.0 294L248.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M282.67 294L282.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M317.33 294L317.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M352.0 294L352.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M386.67 294L386.67 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M421.33 294L421.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M456.0 294L456.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M490.67 294L490.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M525.33 294L525.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560.0 294L560.0 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M594.67 294L594.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M629.33 294L629.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M664.0 294L664.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M698.67 294L698.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M733.33 294L733.33 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M768.0 294L768.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M802.67 294L802.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M837.33 294L837.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M872.0 294L872.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M906.67 294L906.67 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M941.33 294L941.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M976.0 294L976.0 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1010.67 294L1010.67 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1045.33 294L1045.33 301" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M1080.0 294L1080.0 309" fill="none" stroke="#838094" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M560 247L560 312" fill="none" stroke="#fcf2ff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M552 246H568L560 258Z" fill="#fcf2ff" stroke="none" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="40" y="345" font-size="22" font-family="Arial" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="start" >0.0 s</text>
+<text x="560" y="345" font-size="22" font-family="Arial" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="middle" >1.5 s   /   Frame 45</text>
+<text x="1080" y="345" font-size="22" font-family="Arial" font-weight="600" letter-spacing="0" fill="#f7f8f2" text-anchor="end" >3.0 s</text>
+</svg>
