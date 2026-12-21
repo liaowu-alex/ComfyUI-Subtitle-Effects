@@ -1,6 +1,6 @@
 # ComfyUI Subtitle Effects
 
-[English](README.md) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
 在 ComfyUI 里给视频添加逐字弹出、滚动、拉伸或翻转字幕。Pillow 在 CPU 上绘制文字，再逐帧合成到输入画面。
 

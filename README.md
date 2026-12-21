@@ -2,7 +2,7 @@
 
 Turn timed text into animated captions on your video frames. Connect one subtitle source to four effects and compare styles without retyping a cue.
 
-[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
 ![Two captions over three seconds. "Wait for it." changes to "Here we go!" at 1.5 seconds.](./overview.svg)
 
