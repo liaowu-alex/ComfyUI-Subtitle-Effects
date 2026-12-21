@@ -1,8 +1,16 @@
 # Four-Line Flip Subtitle
 
-ComfyUI node: `Four-Line Flip Subtitle (四行翻转字幕)`
+![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
 
-This node implements the subtitle flip rules confirmed from the reference video.
+Build a stack of four lines. When the next group starts, the previous lines flip together. Watch the **bottom-right** panel as the fifth word arrives.
+
+[All effects](../README.md) · [Workflow screenshot](../README.md#workflow) · [中文指南](../README.zh-CN.md)
+
+![One word arrives each second over a night sky. Spring Pop, Cascade Scroller, Speed Stretch and Four-Line Flip share the same cues.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
+
+[Demo · 6 s MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/demo.mp4) · [Clip and workflow ZIP](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/archive/2e586408bda6ca76cc00018146ccae76fcb25367.zip) · [Settings for all four effects](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/settings.json)
+
+To try this style, open the [Spring Pop workflow](../README.md#workflow) and swap its effect node for **Four-Line Flip Subtitle**. Reconnect the image batch and subtitle data, then send the new frames to **Create Video**. Match the example at **24 fps**.
 
 ## Core Rules
 

@@ -1,10 +1,22 @@
 # ComfyUI Subtitle Effects
 
-[English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
 
-在 ComfyUI 里给视频添加逐字弹出、滚动、拉伸或翻转字幕。Pillow 在 CPU 上绘制文字，再逐帧合成到输入画面。
+一份时间轴，四种字幕动效。用同一段画面和同一句话，直接比较逐字弹出、滚动、拉伸和四行翻转。
 
-![一段三秒的双句字幕与对应时间线](./overview.svg)
+[安装](#安装) · [English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+
+![同一段星空视频上的四种字幕效果，每秒出现一个新词](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
+
+[演示视频 · 6 秒 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/demo.mp4) · [视频和工作流 ZIP](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/archive/2e586408bda6ca76cc00018146ccae76fcb25367.zip) · [四种效果的参数](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/settings.json)
+
+## 工作流
+
+![星空视频拆帧后与 Subtitle Source 一起接入逐字弹出节点，再以 24 fps 合成视频](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/workflow.jpg)
+
+[逐字弹出工作流 JSON](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/spring-pop.json) · [星空底片 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/stars.mp4)
+
+这条工作流复现左上角效果。将 `stars.mp4` 放入 `ComfyUI/input/`，导入 JSON 并选中视频。字幕源、动效和合成节点都用 **24 fps**。切换动效时可以沿用同一份字幕数据。
 
 ## ✨ 特点
 
@@ -32,7 +44,7 @@
 
 ---
 
-## 🔌 安装
+## 安装
 
 ### 方式一　手动安装
 
@@ -57,15 +69,15 @@ python -m pip install "Pillow>=10" "jieba>=0.42" "hanlp>=2.1"
 
 ## 🚀 快速上手
 
-最简单的一条链路：
+下面用另一段三秒短片练习接线。
 
 ```
-[Load Video / 你的帧序列] ──IMAGE──┐
+[Get Video Components] ─────IMAGE──┐
                                     ├──> [Per-Character Spring Pop] ──IMAGE──> [Save/合成]
 [Subtitle Source] ──SUBTITLE_DATA──┘
 ```
 
-1. 用任意方式得到视频帧 `IMAGE`（例如 Load Video / VHS 节点）
+1. 原生 **Load Video** 先接 **Get Video Components**，从后者取出 `IMAGE`。使用 VHS 时也可以直接取出图像批次。
 2. 放一个 **Subtitle Source**，填入字幕（见下方格式），输出 `SUBTITLE_DATA`
 3. 把 `IMAGE` 和 `SUBTITLE_DATA` 一起接进任一动效节点
 4. 动效节点输出叠好字幕的帧，接到保存/视频合成节点

@@ -1,10 +1,22 @@
 # ComfyUI Subtitle Effects
 
-Turn timed text into animated captions on your video frames. Connect one subtitle source to four effects and compare styles without retyping a cue.
+![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
+
+Animate captions in ComfyUI. Compare four styles on the same six words, then switch effects without retyping your cues.
 
 [Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
-![Two captions over three seconds. "Wait for it." changes to "Here we go!" at 1.5 seconds.](./overview.svg)
+![One word arrives each second over a night sky. Spring Pop, Cascade Scroller, Speed Stretch and Four-Line Flip share the same cues.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
+
+[Demo · 6 s MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/demo.mp4) · [Clip and workflow ZIP](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/archive/2e586408bda6ca76cc00018146ccae76fcb25367.zip) · [Settings for all four effects](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/settings.json)
+
+## Workflow
+
+![Load Video feeds Get Video Components. Spring Pop combines its frames with Subtitle Source and sends the result to Create Video at 24 fps.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/workflow.jpg)
+
+[Spring Pop workflow JSON](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/spring-pop.json) · [Background clip](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/stars.mp4)
+
+To recreate the **top-left** panel, save `stars.mp4` in `ComfyUI/input/`, open the workflow and select the clip. Keep the source, effect and encoder at **24 fps**. Reuse the same subtitle data to try the other effects.
 
 ## Quick start
 
@@ -18,9 +30,9 @@ python -m pip install "Pillow>=10" "jieba>=0.42" "hanlp>=2.1"
 
 Restart ComfyUI and look under **Subtitle Effects**.
 
-### Caption a three-second clip
+### Try a separate three-second clip at 30 fps
 
-1. Load 90 video frames at 30 fps. Connect the `IMAGE` batch to **Per-Character Spring Pop**.
+1. Load a 90-frame clip at 30 fps. Connect **Load Video** to **Get Video Components**, then send its `IMAGE` batch to **Per-Character Spring Pop**.
 2. Add **Subtitle Source**, leave `format` on `auto` and paste both lines into `text`.
 
    ```text
