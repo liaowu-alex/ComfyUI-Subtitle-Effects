@@ -1,20 +1,20 @@
-# ComfyUI Subtitle Effects
+# ComfyUI 字幕动效
 
-![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
+[![English](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/lang-en.svg)](README.md#comfyui-subtitle-effects "Switch to English") [![简体中文](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/lang-zh-active.svg)](#comfyui-字幕动效 "简体中文") &nbsp; ![ComfyUI 视频 · 字幕 4 种动效 · 许可 MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/badges.zh-CN.svg)
 
-一份时间轴，四种字幕动效。用同一段画面和同一句话，直接比较逐字弹出、滚动、拉伸和四行翻转。
+用同一句「一颗流星轻轻落进你的梦里」，比较逐字弹出、播客滚动、光速拉伸和四行翻转。四种动效共用一条时间轴，切换时不用重新输入字幕。
 
-[安装](#安装) · [English](README.md) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[安装](#安装) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
-![同一段星空视频上的四种字幕效果，每秒出现一个新词](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
+![在同一段星空视频上对比四种字幕动效，每秒出现两个字。](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/demo.zh-CN.gif)
 
-[演示视频 · 6 秒 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/demo.mp4) · [视频和工作流 ZIP](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/archive/2e586408bda6ca76cc00018146ccae76fcb25367.zip) · [四种效果的参数](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/settings.json)
+[演示视频 · 6 秒 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/d850bb1197a4221f02664d242b68a60eb6e41d66/demo.zh-CN.mp4) · [视频和工作流 ZIP](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/archive/d850bb1197a4221f02664d242b68a60eb6e41d66.zip) · [四种效果的参数](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/d850bb1197a4221f02664d242b68a60eb6e41d66/settings.zh-CN.json)
 
 ## 工作流
 
-![星空视频拆帧后与 Subtitle Source 一起接入逐字弹出节点，再以 24 fps 合成视频](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/workflow.jpg)
+![拆分后的星空视频帧与字幕输入源一起接入逐字弹出节点，再以每秒 24 帧合成视频。](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/workflow.zh-CN.jpg)
 
-[逐字弹出工作流 JSON](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/spring-pop.json) · [星空底片 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/stars.mp4)
+[逐字弹出工作流 JSON](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/d850bb1197a4221f02664d242b68a60eb6e41d66/spring-pop.zh-CN.json) · [星空底片 MP4](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/blob/2e586408bda6ca76cc00018146ccae76fcb25367/stars.mp4)
 
 这条工作流复现左上角效果。将 `stars.mp4` 放入 `ComfyUI/input/`，导入 JSON 并选中视频。字幕源、动效和合成节点都用 **24 fps**。切换动效时可以沿用同一份字幕数据。
 
@@ -69,12 +69,12 @@ python -m pip install "Pillow>=10" "jieba>=0.42" "hanlp>=2.1"
 
 ## 🚀 快速上手
 
-下面用另一段三秒短片练习接线。
+用上面六秒的星空视频练习接线。
 
 ```
-[Get Video Components] ─────IMAGE──┐
-                                    ├──> [Per-Character Spring Pop] ──IMAGE──> [Save/合成]
-[Subtitle Source] ──SUBTITLE_DATA──┘
+[拆分视频] ────── IMAGE ──────┐
+                              ├─→ [逐字弹出] ── IMAGE ─→ [合成视频] ─→ [保存视频]
+[字幕输入源] ─ SUBTITLE_DATA ─┘
 ```
 
 1. 原生 **Load Video** 先接 **Get Video Components**，从后者取出 `IMAGE`。使用 VHS 时也可以直接取出图像批次。
@@ -82,11 +82,15 @@ python -m pip install "Pillow>=10" "jieba>=0.42" "hanlp>=2.1"
 3. 把 `IMAGE` 和 `SUBTITLE_DATA` 一起接进任一动效节点
 4. 动效节点输出叠好字幕的帧，接到保存/视频合成节点
 
-按 30 fps 试跑时，可用 90 帧画面，在 **Subtitle Source** 的 `text` 中填入以下内容。保持 `format=auto`，输入源、动效和视频输出都设为 30 fps。
+在 **字幕输入源（Subtitle Source）** 的 `text` 中粘贴以下时间轴。保持 `format=auto`，输入源、动效和视频输出都设为 **24 fps**。
 
 ```text
-(0.0, 1.5) Wait for it.
-(1.5, 3.0) Here we go!
+(0.0, 1.0) 一颗
+(1.0, 2.0) 流星
+(2.0, 3.0) 轻轻
+(3.0, 4.0) 落进
+(4.0, 5.0) 你的
+(5.0, 6.0) 梦里
 ```
 
 动效节点先用包含有效条目的 `subtitle_data`，再尝试 `srt_path` 指向的文件，最后使用节点的 `text`。四行翻转的 `text` 按普通段落处理。需要精确时间轴时请连接 **Subtitle Source**。

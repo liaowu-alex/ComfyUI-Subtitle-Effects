@@ -1,10 +1,10 @@
 # ComfyUI Subtitle Effects
 
-![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
+[![English](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/lang-en-active.svg)](#comfyui-subtitle-effects "English") [![简体中文](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/lang-zh.svg)](README.zh-CN.md#comfyui-字幕动效 "切换到简体中文") &nbsp; ![ComfyUI Video · Captions 4 effects · License MIT](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/badges.svg)
 
 Animate captions in ComfyUI. Compare four styles on the same six words, then switch effects without retyping your cues.
 
-[Quick start](#quick-start) · [Chinese guide](README.zh-CN.md) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[Quick start](#quick-start) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
 ![One word arrives each second over a night sky. Spring Pop, Cascade Scroller, Speed Stretch and Four-Line Flip share the same cues.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
 
