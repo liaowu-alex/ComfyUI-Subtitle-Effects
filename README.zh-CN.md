@@ -4,7 +4,7 @@
 
 用同一句「一颗流星轻轻落进你的梦里」，比较逐字弹出、播客滚动、光速拉伸和四行翻转。四种动效共用一条时间轴，切换时不用重新输入字幕。
 
-[安装](#安装) · [Discord 交流群](https://discord.gg/p4U8vnY5ET) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[安装](#安装) · [反馈问题](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
 ![在同一段星空视频上对比四种字幕动效，每秒出现两个字。](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@d850bb1197a4221f02664d242b68a60eb6e41d66/demo.zh-CN.gif)
 

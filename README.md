@@ -4,7 +4,7 @@
 
 Animate captions in ComfyUI. Compare four styles on the same six words, then switch effects without retyping your cues.
 
-[Quick start](#quick-start) · [Join Discord](https://discord.gg/p4U8vnY5ET) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
+[Quick start](#quick-start) · [Report an issue](https://github.com/liaowu-alex/ComfyUI-Subtitle-Effects/issues)
 
 ![One word arrives each second over a night sky. Spring Pop, Cascade Scroller, Speed Stretch and Four-Line Flip share the same cues.](https://cdn.jsdelivr.net/gh/liaowu-alex/ComfyUI-Subtitle-Effects@2e586408bda6ca76cc00018146ccae76fcb25367/demo.gif)
 
